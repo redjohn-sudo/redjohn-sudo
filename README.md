@@ -44,17 +44,17 @@
   </tr>
   <tr>
     <td width="50%" align="center">An AI red-team toolkit for indirect prompt injection against tool-using agents, with a local arena where attacks and defenses co-evolve: each break ships with the defense that stops it. Authorized targets only. (Python)<br><a href="https://github.com/redjohn-sudo/badcode">Code →</a></td>
-    <td width="50%" align="center">Un petit jeu en pixel art ou vivent mes LLM, ma femme et moi.</td>
+    <td width="50%" align="center">A small pixel-art game where my LLMs, my partner and I live.</td>
   </tr>
 </table>
 
 ## Stack
 
 <p align="center"><b>Languages &amp; frameworks</b></p>
-<p align="center"><img src="https://skillicons.dev/icons?i=py,rust,c,ts,js,html,css,bash,react,tauri,fastapi,flask,nodejs,pytorch,opencv&perline=15" alt="Python, Rust, C, TypeScript, JavaScript, HTML, CSS, Bash, React, Tauri, FastAPI, Flask, Node.js, PyTorch, OpenCV" /></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=py,rust,c,ts,js,html,css,bash,react,fastapi,nodejs,opencv&perline=15" alt="Python, Rust, C, TypeScript, JavaScript, HTML, CSS, Bash, React, FastAPI, Node.js, OpenCV" /></p>
 
 <p align="center"><b>Tools &amp; infra</b></p>
-<p align="center"><img src="https://skillicons.dev/icons?i=git,github,linux,apple,docker,sqlite,postgres,vim,vercel,netlify&perline=15" alt="Git, GitHub, Linux, macOS, Docker, SQLite, Postgres, Vim, Vercel, Netlify" /></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=git,github,linux,apple,docker,sqlite,vercel,netlify&perline=15" alt="Git, GitHub, Linux, macOS, Docker, SQLite, Vercel, Netlify" /></p>
 
 <p align="center">Also: LLM agents · MCP · Claude Agent SDK · llama.cpp / GGUF · Ollama · RAG · YOLO · red-team / prompt injection</p>
 
