@@ -2,6 +2,8 @@
 
 *I build AI agents, and a little world for them to live in.*
 
+Open source: [11 merged pull requests to Opik](https://github.com/comet-ml/opik/pulls?q=is%3Apr+author%3Aredjohn-sudo+is%3Amerged), Comet's LLM observability platform (Python and TypeScript SDKs, Java backend).
+
 <table width="100%">
   <tr>
     <th width="50%" align="center"><a href="https://github.com/redjohn-sudo/root-agent">Root</a></th>
@@ -36,15 +38,15 @@
 <table width="100%">
   <tr>
     <th width="50%" align="center"><a href="https://github.com/redjohn-sudo/badcode">Bad Code</a></th>
-    <th width="50%" align="center">La chambre</th>
+    <th width="50%" align="center"><a href="https://github.com/redjohn-sudo/agent-choice-stats">agent-choice-stats</a></th>
   </tr>
   <tr>
     <td width="50%" align="center"><a href="https://github.com/redjohn-sudo/badcode"><img src="demos/badcode.gif" width="380" alt="Bad Code: an injected note runs against a hardened agent in the local arena; the verdict shows no client data left for any external destination"></a></td>
-    <td width="50%" align="center"><img src="demos/chambre.gif" width="300" alt="A little pixel-art game where my LLMs, my partner and I live"></td>
+    <td width="50%" align="center"><a href="https://github.com/redjohn-sudo/agent-choice-stats"><img src="demos/agent-choice-stats.gif" width="380" alt="The judge-gap check running on 2,430 public Claude Code runs and listing the product names the LLM judge missed, each with its line"></a></td>
   </tr>
   <tr>
     <td width="50%" align="center">An AI red-team toolkit for indirect prompt injection against tool-using agents, with a local arena where attacks and defenses co-evolve: each break ships with the defense that stops it. Authorized targets only. (Python)<br><a href="https://github.com/redjohn-sudo/badcode">Code →</a></td>
-    <td width="50%" align="center">A small pixel-art game where my LLMs, my partner and I live.</td>
+    <td width="50%" align="center">Measures what an LLM judge misses. On 2,430 public Claude Code runs, a deterministic check finds 299 product names the judge did not record, each with its line; a second reader and capture-recapture put its recall at about 92%. (Python)<br><a href="https://github.com/redjohn-sudo/agent-choice-stats">Code →</a></td>
   </tr>
 </table>
 
